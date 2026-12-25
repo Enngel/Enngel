@@ -1,17 +1,7 @@
-# Hi, I am Enngel_0
-
 ### Web Application Development (DAW) student | Java, Python & Salesforce
 
 ---
 
-## About Me
-
-- Studying Web Application Development (DAW).
-- Building web applications with Java (Spring Boot) and Python (Django).
-- Working with Apex, SOQL, Lightning Web Components (LWC) and Java in my internship.
-- Currently preparing for the Salesforce Platform Developer I (PD1) certification.
-
----
 
 ## Skills & Technologies
 
